@@ -3,8 +3,6 @@
 ### Rule
 - 하나의 커밋은 되도록 하나의 작업(Issue)으로 한다.
 
-<br>
-
 ### Template
 
 ```[#Issue-No.] Tag: Summary```
@@ -57,12 +55,7 @@
 
    ### 예상 작업 시간
    ex) 3h, 1d
-
-<br>
-
-***
-
-<br>
+   ```
 
 ### Pull Request
 
@@ -76,7 +69,7 @@
 ## 기타
 ```
 
-<br><br>
+<br>
 
 ## 🔸 Git Rule
 
